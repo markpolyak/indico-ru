@@ -24,6 +24,727 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.11.0\n"
 
+#: indico/modules/events/registration/client/js/components/ConsentToPublishDropdown.jsx
+#, needs-review
+msgid "Your participation will only be visible to organizers of this event."
+msgstr "Информация о вашем участии будет видна только организаторам этого мероприятия."
+
+#: indico/modules/events/registration/client/js/components/ConsentToPublishDropdown.jsx
+#, needs-review
+msgid "Your participation will be displayed to other participants of this event."
+msgstr "Информация о вашем участии будет видна другим участникам этого мероприятия."
+
+#: indico/modules/events/registration/client/js/components/ConsentToPublishDropdown.jsx
+#, needs-review
+msgid "Your participation will be displayed to everyone who can see this event."
+msgstr "Информация о вашем участии будет доступна всем, кто может видеть это мероприятие."
+
+#: indico/modules/events/registration/client/js/components/ConsentToPublishDropdown.jsx
+#, needs-review
+msgid "Do not display my participation to anyone"
+msgstr "Никому не показывать информацию о моём участии"
+
+#: indico/modules/events/registration/client/js/components/ConsentToPublishDropdown.jsx
+#, needs-review
+msgid "Display my participation only to other participants of this event"
+msgstr "Показывать информацию о моём участии только другим участникам этого мероприятия"
+
+#: indico/modules/events/registration/client/js/components/ConsentToPublishDropdown.jsx
+#, needs-review
+msgid "Display my participation to everyone who can see this event"
+msgstr "Показывать информацию о моём участии всем, кто может видеть это мероприятие"
+
+#: indico/modules/events/registration/client/js/components/participant-list/ParticipantCountHidden.tsx
+#, needs-review
+msgid "No participants registered."
+msgstr "Зарегистрированных участников нет."
+
+#: indico/modules/events/registration/client/js/components/participant-list/ParticipantCountHidden.tsx
+#, needs-review, python-brace-format
+msgid "{count} participant registered anonymously."
+msgid_plural "{count} participants registered anonymously."
+msgstr[0] "{count} участник зарегистрировался анонимно."
+msgstr[1] "{count} участника зарегистрировались анонимно."
+msgstr[2] "{count} участников зарегистрировались анонимно."
+msgstr[3] "{count} участника зарегистрировались анонимно."
+
+#: indico/modules/events/registration/client/js/components/participant-list/ParticipantCountHidden.tsx
+#, needs-review, python-brace-format
+msgid "Total: {total}"
+msgstr "Всего: {total}"
+
+#: indico/modules/events/registration/client/js/components/participant-list/ParticipantList.tsx
+#, needs-review
+msgid "Show registered participant view"
+msgstr "Показать, как видят список участники"
+
+#: indico/modules/events/registration/client/js/components/participant-list/ParticipantList.tsx
+#, needs-review
+msgid "Show unregistered guest view"
+msgstr "Показать, как видят список гости"
+
+#: indico/modules/events/registration/client/js/components/participant-list/ParticipantList.tsx
+#, needs-review, python-brace-format
+msgid "{count} participant"
+msgid_plural "{count} participants"
+msgstr[0] "{count} участник"
+msgstr[1] "{count} участника"
+msgstr[2] "{count} участников"
+msgstr[3] "{count} участника"
+
+#: indico/modules/events/registration/client/js/components/participant-list/ParticipantTable.tsx
+#, needs-review
+msgid "Rows per page:"
+msgstr "Строк на странице:"
+
+#: indico/modules/events/registration/client/js/components/participant-list/ParticipantTable.tsx
+#, needs-review
+msgid "Search participants"
+msgstr "Поиск участников"
+
+#: indico/modules/events/registration/client/js/components/participant-list/ParticipantTable.tsx
+#, needs-review
+msgid "Check-in status"
+msgstr "Отметка о прибытии"
+
+#: indico/modules/events/registration/client/js/components/participant-list/ParticipantTable.tsx
+#, needs-review
+msgid "No participants to display."
+msgstr "Нет участников для показа."
+
+#: indico/modules/events/registration/client/js/form/FormErrorList.jsx
+#: indico/modules/events/registration/forms.py
+#, needs-review
+msgid "Privacy policy"
+msgstr "Политика конфиденциальности"
+
+#: indico/modules/events/registration/client/js/form/FormErrorList.jsx
+#, needs-review
+msgid "You need to review some of the fields"
+msgstr "Проверьте некоторые поля"
+
+#: indico/modules/events/registration/client/js/form/FormErrorList.jsx
+#, needs-review
+msgid "Fields with errors"
+msgstr "Поля с ошибками"
+
+#: indico/modules/events/registration/client/js/form/FormErrorList.jsx
+#, needs-review, python-brace-format
+msgid "Go to incomplete field {field}: {error}"
+msgstr "Перейти к незаполненному полю {field}: {error}"
+
+#: indico/modules/events/registration/client/js/form/FormItem.jsx
+#, needs-review
+msgid "This field is locked since changing it could trigger a price change."
+msgstr "Поле заблокировано: его изменение может привести к изменению цены."
+
+#: indico/modules/events/registration/client/js/form/FormItem.jsx
+#, needs-review
+msgid "As a manager you can modify it nonetheless."
+msgstr "Как организатор вы всё же можете его изменить."
+
+#: indico/modules/events/registration/client/js/form/FormItem.jsx
+#, needs-review
+msgid "This field is locked due to an expired retention period."
+msgstr "Поле заблокировано: срок хранения данных истёк."
+
+#: indico/modules/events/registration/client/js/form/FormItem.jsx
+#, needs-review
+msgid "The associated registration data has been deleted."
+msgstr "Данные этой регистрации удалены."
+
+#: indico/modules/events/registration/client/js/form/FormItem.jsx
+#, needs-review, python-brace-format
+msgid "Field data will be purged {retentionPeriod} week after the event ended."
+msgid_plural "Field data will be purged {retentionPeriod} weeks after the event ended."
+msgstr[0] "Данные поля будут удалены через {retentionPeriod} неделю после окончания мероприятия."
+msgstr[1] "Данные поля будут удалены через {retentionPeriod} недели после окончания мероприятия."
+msgstr[2] "Данные поля будут удалены через {retentionPeriod} недель после окончания мероприятия."
+msgstr[3] "Данные поля будут удалены через {retentionPeriod} недели после окончания мероприятия."
+
+#: indico/modules/events/registration/client/js/form/FormItem.jsx
+#, needs-review
+msgid "This field is conditionally shown"
+msgstr "Поле показывается при условии"
+
+#: indico/modules/events/registration/client/js/form/FormSection.jsx
+#, needs-review
+msgid "This section is only visible to managers."
+msgstr "Этот раздел виден только организаторам."
+
+#: indico/modules/events/registration/client/js/form/FormSection.jsx
+#, needs-review
+msgid "Disabled fields"
+msgstr "Отключённые поля"
+
+#: indico/modules/events/registration/client/js/form/FormSection.jsx
+#, needs-review
+msgid "These fields won't be displayed to registrants"
+msgstr "Эти поля не будут показаны участникам"
+
+#: indico/modules/events/registration/client/js/form/fields/AccommodationInput.jsx
+#, needs-review, python-brace-format
+msgid "{price} per night"
+msgstr "{price} за ночь"
+
+#: indico/modules/events/registration/client/js/form/fields/AccommodationInput.jsx
+#, needs-review
+msgid "Pick the arrival and departure dates"
+msgstr "Выберите даты прибытия и отъезда"
+
+#: indico/modules/events/registration/client/js/form/fields/AccommodationInput.jsx
+#, needs-review
+msgid "Please enter the arrival date using the specified format"
+msgstr "Введите дату прибытия в указанном формате"
+
+#: indico/modules/events/registration/client/js/form/fields/AccommodationInput.jsx
+#, needs-review
+msgid "Please provide the arrival date"
+msgstr "Укажите дату прибытия"
+
+#: indico/modules/events/registration/client/js/form/fields/AccommodationInput.jsx
+#, needs-review
+msgid "Please enter the departure date using the specified format"
+msgstr "Введите дату отъезда в указанном формате"
+
+#: indico/modules/events/registration/client/js/form/fields/AccommodationInput.jsx
+#, needs-review
+msgid "Please provide the departure date"
+msgstr "Укажите дату отъезда"
+
+#: indico/modules/events/registration/client/js/form/fields/AccommodationInput.jsx
+#, needs-review, python-brace-format
+msgid "Please make sure the arrival date is between {start} and {end}"
+msgstr "Дата прибытия должна быть между {start} и {end}"
+
+#: indico/modules/events/registration/client/js/form/fields/AccommodationInput.jsx
+#, needs-review, python-brace-format
+msgid "Please make sure the departure date is between {start} and {end}"
+msgstr "Дата отъезда должна быть между {start} и {end}"
+
+#: indico/modules/events/registration/client/js/form/fields/AccommodationInput.jsx
+#, needs-review
+msgid "You must select an option"
+msgstr "Выберите один из вариантов"
+
+#: indico/modules/events/registration/client/js/form/fields/AccommodationInput.jsx
+#, needs-review
+msgid "You must select the arrival and departure date"
+msgstr "Выберите даты прибытия и отъезда"
+
+#: indico/modules/events/registration/client/js/form/fields/AccommodationInput.jsx
+#, needs-review
+msgid "The departure period cannot begin before the arrival period."
+msgstr "Период отъезда не может начинаться раньше периода прибытия."
+
+#: indico/modules/events/registration/client/js/form/fields/AccommodationInput.jsx
+#, needs-review
+msgid "The arrival period cannot end after the departure period."
+msgstr "Период прибытия не может заканчиваться позже периода отъезда."
+
+#: indico/modules/events/registration/client/js/form/fields/AccommodationInput.jsx
+#: indico/modules/events/registration/client/js/form/fields/MultiChoiceInput.jsx
+#: indico/modules/events/registration/client/js/form/fields/SingleChoiceInput.jsx
+#, needs-review
+msgid "Choices"
+msgstr "Варианты"
+
+#: indico/modules/events/registration/client/js/form/fields/AccommodationInput.jsx
+#, needs-review
+msgid "You need to have at least one enabled option."
+msgstr "Должен быть включён хотя бы один вариант."
+
+#: indico/modules/events/registration/client/js/form/fields/AccompanyingPersonsInput.jsx
+#, needs-review, python-brace-format
+msgid "{price} (Total: {totalPrice})"
+msgstr "{price} (итого: {totalPrice})"
+
+#: indico/modules/events/registration/client/js/form/fields/AccompanyingPersonsInput.jsx
+#, needs-review
+msgid "Edit this person"
+msgstr "Изменить"
+
+#: indico/modules/events/registration/client/js/form/fields/AccompanyingPersonsInput.jsx
+#, needs-review
+msgid "Edit accompanying person"
+msgstr "Изменить сопровождающее лицо"
+
+#: indico/modules/events/registration/client/js/form/fields/AccompanyingPersonsInput.jsx
+#, needs-review
+msgid "Disable tickets for accompanying persons to enable anonymous accompanying person registration."
+msgstr "Чтобы разрешить анонимную регистрацию сопровождающих лиц, отключите билеты для сопровождающих."
+
+#: indico/modules/events/registration/client/js/form/fields/AccompanyingPersonsInput.jsx
+#, needs-review
+msgid "Maximum per registrant"
+msgstr "Максимум на одного участника"
+
+#: indico/modules/events/registration/client/js/form/fields/AccompanyingPersonsInput.jsx
+#: indico/modules/events/registration/client/js/form/fields/NumberInput.jsx
+#: indico/modules/events/registration/client/js/form/fields/TextInput.jsx
+#: indico/modules/events/registration/client/js/form/fields/TimetableSessions.jsx
+#, needs-review
+msgid "No maximum"
+msgstr "Без ограничения"
+
+#: indico/modules/events/registration/client/js/form/fields/AccompanyingPersonsInput.jsx
+#, needs-review
+msgid "Accompanying persons count against registration limit"
+msgstr "Учитывать сопровождающих лиц в лимите регистраций"
+
+#: indico/modules/events/registration/client/js/form/fields/AccompanyingPersonsInput.jsx
+#, needs-review
+msgid "Anonymous accompanying persons"
+msgstr "Анонимные сопровождающие лица"
+
+#: indico/modules/events/registration/client/js/form/fields/AccompanyingPersonsInput.jsx
+#, needs-review
+msgid "Collect only the number of accompanying persons instead of their names."
+msgstr "Собирать только количество сопровождающих лиц, без имён."
+
+#: indico/modules/events/registration/client/js/form/fields/AccompanyingPersonsInput.jsx
+#, needs-review
+msgid "Tickets and badge printing are not available for anonymous accompanying persons."
+msgstr "Для анонимных сопровождающих лиц билеты и бейджи не печатаются."
+
+#: indico/modules/events/registration/client/js/form/fields/AffiliationInput.jsx
+#, needs-review
+msgid "Allowed affiliations"
+msgstr "Допустимые организации"
+
+#: indico/modules/events/registration/client/js/form/fields/AffiliationInput.jsx
+#, needs-review
+msgid "Predefined and custom affiliations"
+msgstr "Из списка и введённые вручную"
+
+#: indico/modules/events/registration/client/js/form/fields/AffiliationInput.jsx
+#, needs-review
+msgid "Only predefined affiliations"
+msgstr "Только из списка"
+
+#: indico/modules/events/registration/client/js/form/fields/AffiliationInput.jsx
+#, needs-review
+msgid "Only custom affiliations"
+msgstr "Только введённые вручную"
+
+#: indico/modules/events/registration/client/js/form/fields/AffiliationInput.jsx
+#, needs-review
+msgid "Affiliations specified in invitations are custom text and will not be pre-filled in the registration form when only predefined affiliations are allowed."
+msgstr "Организации, указанные в приглашениях, — это произвольный текст. Если разрешены только организации из списка, они не будут подставлены в форму регистрации."
+
+#: indico/modules/events/registration/client/js/form/fields/BooleanInput.jsx
+#: indico/modules/events/registration/client/js/form/fields/CheckboxInput.jsx
+#, needs-review
+msgid "Places limit"
+msgstr "Лимит мест"
+
+#: indico/modules/events/registration/client/js/form/fields/CheckboxInput.jsx
+#, needs-review
+msgid "Checked"
+msgstr "Отмечено"
+
+#: indico/modules/events/registration/client/js/form/fields/CheckboxInput.jsx
+#, needs-review
+msgid "Unchecked"
+msgstr "Не отмечено"
+
+#: indico/modules/events/registration/client/js/form/fields/ChoiceLabel.jsx
+#, needs-review
+msgid "The currently chosen option is not available anymore. If you unselect it you won't be able to choose it back."
+msgstr "Выбранный вариант больше недоступен. Если вы отмените выбор, выбрать его снова будет нельзя."
+
+#: indico/modules/events/registration/client/js/form/fields/ChoiceLabel.jsx
+#, needs-review
+msgid "The currently chosen option has been modified. If you unselect it you may not be able to select it again for the same price."
+msgstr "Выбранный вариант изменился. Если вы отмените выбор, выбрать его снова по той же цене может не получиться."
+
+#: indico/modules/events/registration/client/js/form/fields/ChoiceLabel.jsx
+#, needs-review
+msgid "The currently chosen option has been modified. If you unselect it you may not be able to select it again."
+msgstr "Выбранный вариант изменился. Если вы отмените выбор, выбрать его снова может не получиться."
+
+#: indico/modules/events/registration/client/js/form/fields/ChoiceLabel.jsx
+#, needs-review
+msgid "This option could trigger a price change and has been blocked."
+msgstr "Этот вариант может изменить цену и поэтому заблокирован."
+
+#: indico/modules/events/registration/client/js/form/fields/ChoiceLabel.jsx
+#, needs-review
+msgid "Choosing this option will result in a price change."
+msgstr "Выбор этого варианта изменит цену."
+
+#: indico/modules/events/registration/client/js/form/fields/ChoicesSetup.jsx
+#, needs-review
+msgid "Max. extra slots"
+msgstr "Макс. доп. мест"
+
+#: indico/modules/events/registration/client/js/form/fields/ChoicesSetup.jsx
+#, needs-review
+msgid "All prices are per night"
+msgstr "Все цены указаны за ночь"
+
+#: indico/modules/events/registration/client/js/form/fields/ChoicesSetup.jsx
+#, needs-review
+msgid "Extra slots pay"
+msgstr "Дополнительные места платные"
+
+#: indico/modules/events/registration/client/js/form/fields/ChoicesSetup.jsx
+#, needs-review
+msgid "Disable choice"
+msgstr "Отключить вариант"
+
+#: indico/modules/events/registration/client/js/form/fields/ChoicesSetup.jsx
+#, needs-review
+msgid "Enable choice"
+msgstr "Включить вариант"
+
+#: indico/modules/events/registration/client/js/form/fields/CountryInput.jsx
+#, needs-review
+msgid "Default to affiliation country"
+msgstr "По умолчанию — страна организации"
+
+#: indico/modules/events/registration/client/js/form/fields/DateInput.jsx
+#, needs-review
+msgid "The provided date is invalid."
+msgstr "Указана недопустимая дата."
+
+#: indico/modules/events/registration/client/js/form/fields/DateInput.jsx
+#, needs-review, python-brace-format
+msgid "The provided date cannot be earlier than {minDate}."
+msgstr "Дата не может быть раньше {minDate}."
+
+#: indico/modules/events/registration/client/js/form/fields/DateInput.jsx
+#, needs-review, python-brace-format
+msgid "The provided date cannot be later than {maxDate}."
+msgstr "Дата не может быть позже {maxDate}."
+
+#: indico/modules/events/registration/client/js/form/fields/DateInput.jsx
+#, needs-review
+msgid "Minimum date"
+msgstr "Минимальная дата"
+
+#: indico/modules/events/registration/client/js/form/fields/DateInput.jsx
+#, needs-review
+msgid "Maximum date"
+msgstr "Максимальная дата"
+
+#: indico/modules/events/registration/client/js/form/fields/DateInput.jsx
+#, needs-review
+msgid "Invalid minimum date (must be first of the month/year)"
+msgstr "Недопустимая минимальная дата (должна быть первым днём месяца или года)"
+
+#: indico/modules/events/registration/client/js/form/fields/DateInput.jsx
+#, needs-review
+msgid "Invalid maximum date (must be last of the month/year)"
+msgstr "Недопустимая максимальная дата (должна быть последним днём месяца или года)"
+
+#: indico/modules/events/registration/client/js/form/fields/EmailInput.jsx
+#, needs-review
+msgid "There is already a registration with this email address."
+msgstr "Регистрация с этим адресом электронной почты уже существует."
+
+#: indico/modules/events/registration/client/js/form/fields/EmailInput.jsx
+#, needs-review
+msgid "You cannot use this email address to register."
+msgstr "С этим адресом электронной почты зарегистрироваться нельзя."
+
+#: indico/modules/events/registration/client/js/form/fields/EmailInput.jsx
+#, needs-review
+msgid "Please log in using your Indico account to use this email address."
+msgstr "Чтобы использовать этот адрес электронной почты, войдите в свою учётную запись Indico."
+
+#: indico/modules/events/registration/client/js/form/fields/EmailInput.jsx
+#, needs-review
+msgid "This email address is not associated with your Indico account."
+msgstr "Этот адрес электронной почты не связан с вашей учётной записью Indico."
+
+#: indico/modules/events/registration/client/js/form/fields/EmailInput.jsx
+#, needs-review, python-brace-format
+msgid "The registration will be re-associated to a different user ({name})."
+msgstr "Регистрация будет привязана к другому пользователю ({name})."
+
+#: indico/modules/events/registration/client/js/form/fields/EmailInput.jsx
+#, needs-review, python-brace-format
+msgid "The registration will be disassociated from the current user ({name})."
+msgstr "Регистрация будет отвязана от текущего пользователя ({name})."
+
+#: indico/modules/events/registration/client/js/form/fields/EmailInput.jsx
+#, needs-review
+msgid "The registration will not be associated with any Indico account."
+msgstr "Регистрация не будет связана ни с какой учётной записью Indico."
+
+#: indico/modules/events/registration/client/js/form/fields/EmailInput.jsx
+#, needs-review
+msgid "The registration will be associated with your Indico account."
+msgstr "Регистрация будет связана с вашей учётной записью Indico."
+
+#: indico/modules/events/registration/client/js/form/fields/EmailInput.jsx
+#, needs-review, python-brace-format
+msgid "The registration will remain associated with the Indico account {name}."
+msgstr "Регистрация останется связанной с учётной записью Indico {name}."
+
+#: indico/modules/events/registration/client/js/form/fields/EmailInput.jsx
+#, needs-review, python-brace-format
+msgid "The registration will be associated with the Indico account {name}."
+msgstr "Регистрация будет связана с учётной записью Indico {name}."
+
+#: indico/modules/events/registration/client/js/form/fields/MultiChoiceInput.jsx
+#: indico/modules/events/registration/client/js/form/fields/SingleChoiceInput.jsx
+#, needs-review
+msgid "Extra slots"
+msgstr "Доп. места"
+
+#: indico/modules/events/registration/client/js/form/fields/MultiChoiceInput.jsx
+#, needs-review, python-brace-format
+msgid "At most {n} option can be selected"
+msgid_plural "At most {n} options can be selected"
+msgstr[0] "Можно выбрать не более {n} варианта"
+msgstr[1] "Можно выбрать не более {n} вариантов"
+msgstr[2] "Можно выбрать не более {n} вариантов"
+msgstr[3] "Можно выбрать не более {n} варианта"
+
+#: indico/modules/events/registration/client/js/form/fields/MultiChoiceInput.jsx
+#: indico/modules/events/registration/client/js/form/fields/TimetableSessions.jsx
+#, needs-review
+msgid "Maximum number of choices"
+msgstr "Максимальное количество вариантов"
+
+#: indico/modules/events/registration/client/js/form/fields/MultiChoiceInput.jsx
+#, needs-review
+msgid "Maximum number of choices that can be selected. Leave empty to unset."
+msgstr "Сколько вариантов можно выбрать. Оставьте пустым, чтобы не ограничивать."
+
+#: indico/modules/events/registration/client/js/form/fields/MultiChoiceInput.jsx
+#: indico/modules/events/registration/client/js/form/fields/SingleChoiceInput.jsx
+#, needs-review
+msgid "Enable extra slots"
+msgstr "Разрешать дополнительные места"
+
+#: indico/modules/events/registration/client/js/form/fields/NumberInput.jsx
+#: indico/modules/events/registration/client/js/form/fields/TimetableSessions.jsx
+#, needs-review
+msgid "The minimum value cannot be greater than the maximum value."
+msgstr "Минимальное значение не может быть больше максимального."
+
+#: indico/modules/events/registration/client/js/form/fields/PhoneInput.jsx
+#, needs-review
+msgid "Please use the international phone number format (e.g. +41 1234567)"
+msgstr "Используйте международный формат номера телефона (например, +7 9123456789)"
+
+#: indico/modules/events/registration/client/js/form/fields/PhoneInput.jsx
+#, needs-review
+msgid "Require international format (e.g. +41 1234567)"
+msgstr "Требовать международный формат (например, +7 9123456789)"
+
+#: indico/modules/events/registration/client/js/form/fields/PictureInput.jsx
+#, needs-review
+msgid "Minimum picture size"
+msgstr "Минимальный размер фотографии"
+
+#: indico/modules/events/registration/client/js/form/fields/PictureInput.jsx
+#, needs-review
+msgid "Minimum picture size that can be uploaded in pixels. Leave empty for no min size validation."
+msgstr "Минимальный размер загружаемой фотографии в пикселях. Оставьте пустым, чтобы не проверять."
+
+#: indico/modules/events/registration/client/js/form/fields/PlacesLeftLabel.jsx
+#, needs-review, python-brace-format
+msgid "{count} place left"
+msgid_plural "{count} places left"
+msgstr[0] "Осталось {count} место"
+msgstr[1] "Осталось {count} места"
+msgstr[2] "Осталось {count} мест"
+msgstr[3] "Осталось {count} места"
+
+#: indico/modules/events/registration/client/js/form/fields/ShowIfInput.jsx
+#, needs-review
+msgid "Show if"
+msgstr "Показывать, если"
+
+#. Form field
+#: indico/modules/events/registration/client/js/form/fields/ShowIfInput.jsx
+#, needs-review
+msgid "Field"
+msgstr "Поле"
+
+#: indico/modules/events/registration/client/js/form/fields/ShowIfInput.jsx
+#, needs-review
+msgid "Select field..."
+msgstr "Выберите поле..."
+
+#: indico/modules/events/registration/client/js/form/fields/ShowIfInput.jsx
+#, needs-review
+msgid "Has values"
+msgstr "Имеет значения"
+
+#: indico/modules/events/registration/client/js/form/fields/ShowIfInput.jsx
+#, needs-review
+msgid "Has value"
+msgstr "Имеет значение"
+
+#: indico/modules/events/registration/client/js/form/fields/ShowIfInput.jsx
+#, needs-review
+msgid "Select values..."
+msgstr "Выберите значения..."
+
+#: indico/modules/events/registration/client/js/form/fields/SingleChoiceInput.jsx
+#, needs-review
+msgid "Default option"
+msgstr "Вариант по умолчанию"
+
+#: indico/modules/events/registration/client/js/form/fields/TextAreaInput.jsx
+#, needs-review
+msgid "Rows"
+msgstr "Количество строк"
+
+#: indico/modules/events/registration/client/js/form/fields/TextInput.jsx
+#, needs-review
+msgid "If you want to make the field required, select the \"Required field\" checkbox. The minimum length only applies if the field is not empty."
+msgstr "Чтобы сделать поле обязательным, включите «Обязательное поле». Минимальная длина проверяется, только если поле заполнено."
+
+#: indico/modules/events/registration/client/js/form/fields/TimetableSessions.jsx
+#, needs-review, python-brace-format
+msgid "{selectedBlocks} block selected)"
+msgid_plural "{selectedBlocks} blocks selected)"
+msgstr[0] "выбран {selectedBlocks} блок)"
+msgstr[1] "выбрано {selectedBlocks} блока)"
+msgstr[2] "выбрано {selectedBlocks} блоков)"
+msgstr[3] "выбрано {selectedBlocks} блока)"
+
+#: indico/modules/events/registration/client/js/form/fields/TimetableSessions.jsx
+#, needs-review, python-brace-format
+msgid "Please select at least {minimum} session block"
+msgid_plural "Please select at least {minimum} session blocks"
+msgstr[0] "Выберите не менее {minimum} блока сессий"
+msgstr[1] "Выберите не менее {minimum} блоков сессий"
+msgstr[2] "Выберите не менее {minimum} блоков сессий"
+msgstr[3] "Выберите не менее {minimum} блока сессий"
+
+#: indico/modules/events/registration/client/js/form/fields/TimetableSessions.jsx
+#, needs-review, python-brace-format
+msgid "Please select no more than {maximum} session block"
+msgid_plural "Please select no more than {maximum} session blocks"
+msgstr[0] "Выберите не более {maximum} блока сессий"
+msgstr[1] "Выберите не более {maximum} блоков сессий"
+msgstr[2] "Выберите не более {maximum} блоков сессий"
+msgstr[3] "Выберите не более {maximum} блока сессий"
+
+#: indico/modules/events/registration/client/js/form/fields/TimetableSessions.jsx
+#, needs-review
+msgid "Collapse days"
+msgstr "Сворачивать дни"
+
+#: indico/modules/events/registration/client/js/form/fields/TimetableSessions.jsx
+#, needs-review
+msgid "Minimum number of choices"
+msgstr "Минимальное количество вариантов"
+
+#: indico/modules/events/registration/client/js/form/fields/TimetableSessions.jsx
+#, needs-review
+msgid "No minimum"
+msgstr "Без минимума"
+
+#: indico/modules/events/registration/client/js/form/fields/registry.js
+#, needs-review
+msgid "Text area"
+msgstr "Многострочное поле"
+
+#: indico/modules/events/registration/client/js/form/fields/registry.js
+#, needs-review
+msgid "Checkbox"
+msgstr "Флажок"
+
+#: indico/modules/events/registration/client/js/form/fields/registry.js
+#, needs-review
+msgid "Timetable Sessions"
+msgstr "Сессии из расписания"
+
+#: indico/modules/events/registration/client/js/form_submission/RegistrationFormSubmission.jsx
+#, needs-review, python-brace-format
+msgid "I have read and agree to the {url}Privacy policy{/url}"
+msgstr "Я прочитал(а) {url}политику конфиденциальности{/url} и согласен(на) с ней"
+
+#: indico/modules/events/registration/client/js/form_submission/RegistrationFormSubmission.jsx
+#, needs-review
+msgid "Management Options"
+msgstr "Параметры для организаторов"
+
+#: indico/modules/events/registration/client/js/form_submission/RegistrationFormSubmission.jsx
+#, needs-review
+msgid "Send an email notification to the user"
+msgstr "Отправить пользователю уведомление по электронной почте"
+
+#: indico/modules/events/registration/client/js/form_submission/RegistrationFormSubmission.jsx
+#, needs-review
+msgid "Ignore field requirements for custom fields"
+msgstr "Не проверять обязательность дополнительных полей"
+
+#: indico/modules/events/registration/client/js/form_submission/RegistrationFormSubmission.jsx
+#, needs-review
+msgid "Specify whether you consent to being included in the event's list of participants"
+msgstr "Укажите, согласны ли вы на включение в список участников мероприятия"
+
+#: indico/modules/events/registration/client/js/form_submission/RegistrationFormSubmission.jsx
+#: indico/modules/events/registration/templates/display/event_header.html
+#: indico/modules/events/registration/templates/display/regform_list.html
+#: indico/modules/events/registration/templates/management/regform_reglist.html
+#: indico/modules/oauth/templates/app_new.html
+#, needs-review
+msgid "Register"
+msgstr "Зарегистрироваться"
+
+#: indico/modules/events/registration/templates/display/conference_home.html
+#: indico/modules/rb/client/js/modules/bookRoom/BookRoom.jsx
+#: indico/modules/rb/client/js/modules/roomList/RoomList.jsx
+#, needs-review
+msgid "See details"
+msgstr "Подробнее"
+
+#: indico/modules/events/registration/client/js/form/fields/BooleanInput.jsx
+#: indico/modules/events/registration/client/js/form/fields/CheckboxInput.jsx
+#, needs-review
+msgctxt "Places limit"
+msgid "None"
+msgstr "Без ограничения"
+
+#: indico/modules/events/registration/client/js/form/fields/BooleanInput.jsx
+#, needs-review
+msgctxt "Default value"
+msgid "None"
+msgstr "Нет"
+
+#: indico/modules/events/registration/client/js/form/fields/ChoicesSetup.jsx
+#, needs-review
+msgctxt "Choice"
+msgid "Add new"
+msgstr "Добавить"
+
+#: indico/modules/events/registration/client/js/form/fields/SingleChoiceInput.jsx
+#, needs-review
+msgctxt "Choice"
+msgid "None"
+msgstr "Нет"
+
+#: indico/modules/events/registration/client/js/form/fields/MultiChoiceInput.jsx
+#, needs-review
+msgctxt "Number of choices"
+msgid "Unlimited"
+msgstr "Без ограничения"
+
+#: indico/modules/events/registration/client/js/form/fields/PictureInput.jsx
+#, needs-review
+msgctxt "Minimum size"
+msgid "Unlimited"
+msgstr "Без ограничения"
+
+#. Apply for participation (analogous to 'Register' but 'Apply' is used when
+#. the registration form is moderated)
+#: indico/modules/events/registration/client/js/form_submission/RegistrationFormSubmission.jsx
+#: indico/modules/events/registration/templates/display/regform_list.html
+#, needs-review
+msgctxt "Registration"
+msgid "Apply"
+msgstr "Подать заявку"
+
 #: indico/modules/events/abstracts/placeholders.py
 msgid "The first name of the submitter"
 msgstr "Имя и отчество отправителя"
@@ -31,4 +752,1030 @@ msgstr "Имя и отчество отправителя"
 #: indico/modules/events/abstracts/placeholders.py
 msgid "The first name of the target abstract's submitter (merge or duplicate)"
 msgstr "Имя и отчество отправителя тезисов, с которыми объединены эти тезисы или которые они дублируют"
+
+#: indico/modules/events/payment/controllers.py
+#, needs-review, python-brace-format
+msgid "Settings for {} saved"
+msgstr "Настройки {} сохранены"
+
+#: indico/modules/events/payment/controllers.py
+#, needs-review
+msgid "The registration doesn't need to be paid"
+msgstr "Эту регистрацию не нужно оплачивать"
+
+#: indico/modules/events/payment/plugins.py
+#, needs-review
+msgid "The name of the payment method displayed to the user."
+msgstr "Название способа оплаты, которое видит пользователь."
+
+#: indico/modules/events/payment/plugins.py
+#, needs-review
+msgid "Only enabled payment methods can be selected by registrants."
+msgstr "Участники могут выбрать только включённые способы оплаты."
+
+#: indico/modules/events/payment/templates/event_checkout.html
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review
+msgid "Checkout"
+msgstr "Оплата"
+
+#: indico/modules/events/payment/templates/event_checkout.html
+#, needs-review, python-format
+msgid "You need to pay %(price)s for your registration."
+msgstr "Сумма к оплате за регистрацию: %(price)s."
+
+#: indico/modules/events/payment/templates/event_checkout.html
+#, needs-review, python-format
+msgid "You can pay using <strong>%(payment_method)s</strong>."
+msgstr "Способ оплаты: <strong>%(payment_method)s</strong>."
+
+#: indico/modules/events/payment/templates/event_checkout.html
+#, needs-review
+msgid "Please select a payment method below to see the final price."
+msgstr "Выберите способ оплаты ниже, чтобы увидеть итоговую цену."
+
+#: indico/modules/events/payment/templates/event_checkout.html
+#, needs-review
+msgid "Payment method"
+msgstr "Способ оплаты"
+
+#: indico/modules/events/payment/templates/event_checkout.html
+#: indico/web/client/js/legacy/libs/indico/Legacy/Util.js
+#, needs-review
+msgid "Please choose an option"
+msgstr "Выберите вариант"
+
+#: indico/modules/events/payment/templates/event_checkout.html
+#, needs-review
+msgid "Payment information"
+msgstr "Сведения об оплате"
+
+#: indico/modules/events/payment/templates/transaction_details.html
+#, needs-review
+msgid "Amount"
+msgstr "Сумма"
+
+#: indico/modules/events/payment/templates/transaction_details.html
+#, needs-review
+msgid "Paid with"
+msgstr "Способ оплаты"
+
+#: indico/modules/events/payment/templates/transaction_details.html
+#, needs-review
+msgid "Paid amount"
+msgstr "Оплаченная сумма"
+
+#: indico/modules/events/payment/templates/transaction_details_manual.html
+#, needs-review
+msgid "Marked as paid by"
+msgstr "Оплата отмечена пользователем"
+
+#: indico/modules/events/payment/templates/transaction_details_manual.html
+#, needs-review
+msgid "Migrated from"
+msgstr "Перенесено из"
+
+#: indico/modules/events/payment/templates/emails/payment_inconsistency_email_to_manager.txt
+#, needs-review
+msgid "Payment inconsistency"
+msgstr "Расхождение в оплате"
+
+#: indico/modules/events/payment/templates/emails/payment_inconsistency_email_to_manager.txt
+#, needs-review, python-format
+msgid "Dear manager of the event %(title)s,"
+msgstr "Уважаемый организатор мероприятия «%(title)s»,"
+
+#: indico/modules/events/payment/templates/emails/payment_inconsistency_email_to_manager.txt
+#, needs-review, python-format
+msgid "It appears that the payment of the registration with ID %(id)s has an incorrect amount of money (received %(paid_amount)s while expecting %(expected_price)s). Please, check with the registrant to see if there was some misunderstanding."
+msgstr "Похоже, сумма оплаты регистрации с ID %(id)s неверна (получено %(paid_amount)s, ожидалось %(expected_price)s). Уточните у участника, не произошла ли ошибка."
+
+#: indico/modules/events/registration/__init__.py
+#: indico/modules/events/registration/templates/display/_event_regform_base.html
+#: indico/modules/events/registration/templates/display/_meeting_registration_base.html
+#: indico/modules/events/registration/templates/display/conference_home.html
+#: indico/modules/events/registration/templates/display/event_header.html
+#: indico/modules/events/registration/templates/emails/custom_email_default.html
+#: indico/modules/events/registration/templates/management/_regform_base.html
+#: indico/modules/events/registration/templates/management/regform_list.html
+#: indico/modules/events/registration/templates/management/regform_reglist.html
+#: indico/modules/events/registration/templates/management/regform_stats.html
+#, needs-review
+msgid "Registration"
+msgid_plural "Registrations"
+msgstr[0] "Регистрация"
+msgstr[1] "Регистрации"
+msgstr[2] "Регистраций"
+msgstr[3] "Регистрации"
+
+#: indico/modules/events/registration/forms.py
+#: indico/modules/events/registration/templates/display/_regform_info.html
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review
+msgid "Registration fee"
+msgstr "Регистрационный взнос"
+
+#: indico/modules/events/registration/controllers/display.py
+#, needs-review
+msgid "This registration form is private."
+msgstr "Это закрытая форма регистрации."
+
+#: indico/modules/events/registration/controllers/display.py
+#, needs-review
+msgid "You are trying to register with a form that requires you to be logged in"
+msgstr "Для регистрации через эту форму нужно войти в систему"
+
+#: indico/modules/events/registration/controllers/display.py
+#, needs-review
+msgid "We could not find a registration for you.  If have already registered, please use the direct access link from the email you received after registering."
+msgstr "Мы не нашли вашу регистрацию. Если вы уже зарегистрировались, воспользуйтесь ссылкой прямого доступа из письма, полученного после регистрации."
+
+#: indico/modules/events/registration/controllers/display.py
+#, needs-review
+msgid "We could not find a registration for you.  If have already registered, please use the direct access link from the email you received after registering or log in to your Indico account."
+msgstr "Мы не нашли вашу регистрацию. Если вы уже зарегистрировались, воспользуйтесь ссылкой прямого доступа из письма, полученного после регистрации, или войдите в свою учётную запись Indico."
+
+#: indico/modules/events/registration/controllers/display.py
+#, needs-review
+msgid "Your registration has been withdrawn."
+msgstr "Ваша регистрация отозвана."
+
+#: indico/modules/events/registration/controllers/management/reglists.py
+#: indico/modules/events/registration/templates/display/regform_display.html
+#: indico/modules/events/registration/templates/display/regform_list.html
+#: indico/modules/events/registration/templates/management/regform.html
+#: indico/modules/events/registration/templates/management/regform_list.html
+#: indico/modules/events/registration/templates/management/regform_reglist.html
+#, needs-review
+msgid "Registration is disabled due to an expired retention period"
+msgstr "Регистрация отключена: срок хранения данных истёк"
+
+#: indico/modules/events/registration/fields/accompanying.py
+#, needs-review
+msgid "Cannot be switched back to named mode when anonymous accompanying persons are registered."
+msgstr "Нельзя вернуться к сбору имён, пока зарегистрированы анонимные сопровождающие лица."
+
+#: indico/modules/events/registration/fields/accompanying.py
+#, needs-review
+msgid "Anonymous accompanying persons cannot be enabled while tickets for accompanying persons are enabled."
+msgstr "Анонимных сопровождающих лиц нельзя включить, пока включены билеты для сопровождающих."
+
+#: indico/modules/events/registration/fields/accompanying.py
+#, needs-review
+msgid "Cannot be enabled when accompanying persons are registered."
+msgstr "Нельзя включить, пока зарегистрированы сопровождающие лица."
+
+#: indico/modules/events/registration/fields/accompanying.py
+#, needs-review, python-brace-format
+msgid "{count} person"
+msgid_plural "{count} persons"
+msgstr[0] "{count} человек"
+msgstr[1] "{count} человека"
+msgstr[2] "{count} человек"
+msgstr[3] "{count} человека"
+
+#: indico/modules/events/registration/fields/accompanying.py
+#: indico/modules/events/registration/fields/simple.py
+#, needs-review
+msgid "There are no places left for this option."
+msgstr "Для этого варианта не осталось мест."
+
+#: indico/modules/events/registration/fields/base.py
+#, needs-review, python-brace-format
+msgid "Value of \"{form_item}\" ({parent_form_item})"
+msgstr "Значение «{form_item}» ({parent_form_item})"
+
+#: indico/modules/events/registration/fields/choices.py
+#, needs-review, python-brace-format
+msgid "No places left for the option: {0}"
+msgstr "Не осталось мест для варианта: {0}"
+
+#: indico/modules/events/registration/fields/choices.py
+#, needs-review, python-brace-format
+msgid "At most {max_choices} option can be selected"
+msgid_plural "At most {max_choices} options can be selected"
+msgstr[0] "Можно выбрать не более {max_choices} варианта"
+msgstr[1] "Можно выбрать не более {max_choices} вариантов"
+msgstr[2] "Можно выбрать не более {max_choices} вариантов"
+msgstr[3] "Можно выбрать не более {max_choices} варианта"
+
+#: indico/modules/events/registration/fields/choices.py
+#, needs-review
+msgid "Arrival/departure date is missing"
+msgstr "Не указана дата прибытия или отъезда"
+
+#: indico/modules/events/registration/fields/choices.py
+#, needs-review
+msgid "Arrival date can't be set after the departure date."
+msgstr "Дата прибытия не может быть позже даты отъезда."
+
+#: indico/modules/events/registration/fields/choices.py
+#, needs-review
+msgid "Arrival date is not within the required range."
+msgstr "Дата прибытия вне допустимого диапазона."
+
+#: indico/modules/events/registration/fields/choices.py
+#, needs-review
+msgid "Departure date is not within the required range."
+msgstr "Дата отъезда вне допустимого диапазона."
+
+#: indico/modules/events/registration/fields/choices.py
+#, needs-review, python-brace-format
+msgid "Not enough rooms in '{0}'"
+msgstr "Недостаточно мест в «{0}»"
+
+#: indico/modules/events/registration/fields/choices.py
+#, needs-review, python-brace-format
+msgid "{n} night"
+msgid_plural "{n} nights"
+msgstr[0] "{n} ночь"
+msgstr[1] "{n} ночи"
+msgstr[2] "{n} ночей"
+msgstr[3] "{n} ночи"
+
+#: indico/modules/events/registration/fields/sessions.py
+#, needs-review, python-brace-format
+msgid "Please select no more than {max} sessions."
+msgstr "Выберите не более {max} сессий."
+
+#: indico/modules/events/registration/fields/sessions.py
+#, needs-review, python-brace-format
+msgid "Please select at least {min} sessions."
+msgstr "Выберите не менее {min} сессий."
+
+#: indico/modules/events/registration/fields/simple.py
+#, needs-review
+msgid "Maximum date must be greater than the minimum date."
+msgstr "Максимальная дата должна быть позже минимальной."
+
+#: indico/modules/events/registration/fields/simple.py
+#, needs-review, python-brace-format
+msgid "Date cannot be before {}"
+msgstr "Дата не может быть раньше {}"
+
+#: indico/modules/events/registration/fields/simple.py
+#, needs-review, python-brace-format
+msgid "Date cannot be after {}"
+msgstr "Дата не может быть позже {}"
+
+#: indico/modules/events/registration/fields/simple.py
+#, needs-review
+msgid "Please enter a valid phone number with international prefix (e.g., +41 1234567)"
+msgstr "Введите номер телефона в международном формате (например, +7 9123456789)"
+
+#: indico/modules/events/registration/fields/simple.py
+#, needs-review
+msgid "Invalid file UUID"
+msgstr "Недопустимый UUID файла"
+
+#: indico/modules/events/registration/fields/simple.py
+#: indico/web/forms/validators.py
+#, needs-review
+msgid "Invalid email address"
+msgstr "Неверный адрес электронной почты"
+
+#: indico/modules/events/registration/fields/simple.py
+#, needs-review
+msgid "Invalid picture file."
+msgstr "Недопустимый файл изображения."
+
+#: indico/modules/events/registration/fields/simple.py
+#, needs-review, python-brace-format
+msgid "The uploaded picture pixels is smaller than the minimum size of {}."
+msgstr "Размер загруженной фотографии меньше минимального ({})."
+
+#: indico/modules/events/registration/models/registrations.py
+#, needs-review
+msgid "Awaiting payment"
+msgstr "Ожидает оплаты"
+
+#: indico/modules/events/registration/models/registrations.py
+#, needs-review
+msgid "Hide all participants"
+msgstr "Скрывать всех участников"
+
+#: indico/modules/events/registration/models/registrations.py
+#, needs-review
+msgid "Show only consenting participants"
+msgstr "Показывать только давших согласие"
+
+#: indico/modules/events/registration/models/registrations.py
+#, needs-review
+msgid "Show all participants"
+msgstr "Показывать всех участников"
+
+#: indico/modules/events/registration/models/registrations.py
+#, needs-review
+msgid "Display to other participants"
+msgstr "Показывать другим участникам"
+
+#: indico/modules/events/registration/models/registrations.py
+#, needs-review
+msgid "Display to everyone"
+msgstr "Показывать всем"
+
+#: indico/modules/events/registration/models/registrations.py
+#, needs-review
+msgid "Cannot reset this registration since there is another valid registration for the same user or email."
+msgstr "Эту регистрацию нельзя сбросить: у того же пользователя или адреса электронной почты есть другая действующая регистрация."
+
+#: indico/modules/events/registration/templates/display/_event_regform_base.html
+#: indico/modules/events/registration/templates/display/_meeting_registration_base.html
+#: indico/modules/events/registration/templates/display/conference_home.html
+#, needs-review
+msgid "Application"
+msgstr "Заявка на участие"
+
+#: indico/modules/events/registration/templates/display/_regform_info.html
+#, needs-review
+msgid "Opened"
+msgstr "Открылась"
+
+#: indico/modules/events/registration/templates/display/_regform_info.html
+#: indico/modules/events/registration/templates/display/regform_list.html
+#, needs-review
+msgid "Opens"
+msgstr "Откроется"
+
+#: indico/modules/events/registration/templates/display/_regform_info.html
+#, needs-review
+msgid "Closed"
+msgstr "Закрылась"
+
+#: indico/modules/events/registration/templates/display/_regform_info.html
+#: indico/modules/events/registration/templates/display/regform_list.html
+#, needs-review
+msgid "Closes"
+msgstr "Закроется"
+
+#: indico/modules/events/registration/templates/display/_regform_invitation_info.html
+#, needs-review
+msgid "You have been invited to register for this event. If you do not wish to participate, please inform the organizers by declining the invitation."
+msgstr "Вас пригласили зарегистрироваться на это мероприятие. Если вы не хотите участвовать, сообщите об этом организаторам — отклоните приглашение."
+
+#: indico/modules/events/registration/templates/display/_regform_invitation_info.html
+#, needs-review
+msgid "Do you really want to decline this invitation? If you change your mind you may still register for the event later."
+msgstr "Вы действительно хотите отклонить приглашение? Если передумаете, вы всё равно сможете зарегистрироваться позже."
+
+#: indico/modules/events/registration/templates/display/_regform_invitation_info.html
+#, needs-review
+msgid "You have declined the invitation, but you may still register for the event."
+msgstr "Вы отклонили приглашение, но ещё можете зарегистрироваться на мероприятие."
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#: indico/modules/events/registration/templates/management/_reglist.html
+#, needs-review
+msgid "The field data has been purged due to an expired retention period"
+msgstr "Данные поля удалены: срок хранения истёк"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review
+msgid "Privacy options"
+msgstr "Настройки конфиденциальности"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review
+msgid "This will restore this participant's visibility based on the form's settings"
+msgstr "Видимость участника снова будет определяться настройками формы"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review
+msgid "This will hide this participant from the list of participants regardless of other settings"
+msgstr "Участник будет скрыт из списка участников независимо от других настроек"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review, python-format
+msgid "<strong>Arrival:</strong> %(arrival_date)s"
+msgstr "<strong>Прибытие:</strong> %(arrival_date)s"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review, python-format
+msgid "<strong>Departure:</strong> %(departure_date)s"
+msgstr "<strong>Отъезд:</strong> %(departure_date)s"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review, python-format
+msgid "<strong>Accommodation:</strong> %(accommodation)s"
+msgstr "<strong>Проживание:</strong> %(accommodation)s"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review
+msgid "Skip to registration summary"
+msgstr "Перейти к сводке регистрации"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review
+msgid "Summary"
+msgstr "Сводка"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review
+msgid "Reference:"
+msgstr "Номер:"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review
+msgid "not published"
+msgstr "не опубликован"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review
+msgid "Unpublish document"
+msgstr "Снять документ с публикации"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review, python-format
+msgid "Unpublish '%(name)s' to the registrant"
+msgstr "Скрыть «%(name)s» от участника"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review, python-format
+msgid "Are you sure you want to unpublish the document '%(name)s' to the registrant?"
+msgstr "Вы уверены, что хотите скрыть документ «%(name)s» от участника?"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review, python-format
+msgid "Publish '%(name)s' to the registrant"
+msgstr "Показать «%(name)s» участнику"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review, python-format
+msgid "Delete the document '%(name)s'?"
+msgstr "Удалить документ «%(name)s»?"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review, python-format
+msgid "Are you sure you want to completely delete the document '%(name)s'?"
+msgstr "Вы уверены, что хотите полностью удалить документ «%(name)s»?"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review
+msgid "There are no documents yet."
+msgstr "Документов пока нет."
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review
+msgid "Invoice"
+msgstr "Счёт"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review
+msgid "Not paid"
+msgstr "Не оплачено"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review
+msgid "Paid"
+msgstr "Оплачено"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review
+msgid "Item"
+msgstr "Позиция"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review
+msgid "Cost"
+msgstr "Стоимость"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#: indico/modules/events/registration/templates/management/_reglist.html
+#, needs-review, python-format
+msgid "%(choice)s (%(nights)s night)"
+msgid_plural "%(choice)s (%(nights)s nights)"
+msgstr[0] "%(choice)s (%(nights)s ночь)"
+msgstr[1] "%(choice)s (%(nights)s ночи)"
+msgstr[2] "%(choice)s (%(nights)s ночей)"
+msgstr[3] "%(choice)s (%(nights)s ночи)"
+
+#: indico/modules/events/registration/templates/display/_registration_summary_blocks.html
+#, needs-review
+msgid "Price adjustment"
+msgstr "Корректировка цены"
+
+#: indico/modules/events/registration/templates/display/conference_home.html
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#: indico/modules/events/registration/templates/management/_registration_details.html
+#, needs-review
+msgid "Get ticket"
+msgstr "Получить билет"
+
+#: indico/modules/events/registration/templates/display/conference_home.html
+#, needs-review, python-format
+msgid "Download ticket for the '%(title)s' registration form"
+msgstr "Скачать билет по форме регистрации «%(title)s»"
+
+#: indico/modules/events/registration/templates/display/conference_home.html
+#, needs-review, python-format
+msgid "Add ticket for the '%(title)s' registration form to Google Wallet"
+msgstr "Добавить билет по форме регистрации «%(title)s» в Google Wallet"
+
+#: indico/modules/events/registration/templates/display/conference_home.html
+#, needs-review, python-format
+msgid "Download ticket for the '%(title)s' registration form for Apple Wallet/Passbook"
+msgstr "Скачать билет по форме регистрации «%(title)s» для Apple Wallet/Passbook"
+
+#: indico/modules/events/registration/templates/display/conference_home.html
+#, needs-review
+msgid "Apple Pass/Passbook"
+msgstr "Apple Pass/Passbook"
+
+#: indico/modules/events/registration/templates/display/conference_home.html
+#, needs-review
+msgid "You are registered for this event, but there are more registration forms available."
+msgstr "Вы зарегистрированы на это мероприятие, но доступны и другие формы регистрации."
+
+#: indico/modules/events/registration/templates/display/conference_home.html
+#, needs-review
+msgid "Application for this event is currently open."
+msgstr "Приём заявок на участие в этом мероприятии открыт."
+
+#: indico/modules/events/registration/templates/display/conference_home.html
+#, needs-review
+msgid "Registration for this event is currently open."
+msgstr "Регистрация на это мероприятие открыта."
+
+#: indico/modules/events/registration/templates/display/conference_home.html
+#, needs-review
+msgid "Apply now"
+msgstr "Подать заявку"
+
+#: indico/modules/events/registration/templates/display/event_header.html
+#: indico/modules/events/registration/templates/display/regform_list.html
+#, needs-review
+msgid "Check details"
+msgstr "Подробнее"
+
+#: indico/modules/events/registration/templates/display/event_header.html
+#, needs-review
+msgid "View full list"
+msgstr "Весь список"
+
+#: indico/modules/events/registration/templates/display/event_header.html
+#, needs-review, python-format
+msgid "%(num)s more participant"
+msgid_plural "%(num)s more participants"
+msgstr[0] "Ещё %(num)s участник"
+msgstr[1] "Ещё %(num)s участника"
+msgstr[2] "Ещё %(num)s участников"
+msgstr[3] "Ещё %(num)s участника"
+
+#: indico/modules/events/registration/templates/display/event_header.html
+#, needs-review
+msgid "See the full list"
+msgstr "Смотреть весь список"
+
+#: indico/modules/events/registration/templates/display/regform_display.html
+#, needs-review, python-format
+msgid "Add registration to \"%(title)s\""
+msgstr "Добавить регистрацию в «%(title)s»"
+
+#: indico/modules/events/registration/templates/display/regform_display.html
+#: indico/modules/events/registration/templates/display/regform_list.html
+#, needs-review
+msgid "Access to the rest of this event is restricted to registered participants."
+msgstr "Остальные разделы мероприятия доступны только зарегистрированным участникам."
+
+#: indico/modules/events/registration/templates/display/regform_display.html
+#, needs-review
+msgid "Registrations are complete"
+msgstr "Мест больше нет"
+
+#: indico/modules/events/registration/templates/display/regform_display.html
+#, needs-review
+msgid "The registration period has not started yet."
+msgstr "Регистрация ещё не началась."
+
+#: indico/modules/events/registration/templates/display/regform_display.html
+#, needs-review
+msgid "The registration period has passed."
+msgstr "Срок регистрации истёк."
+
+#: indico/modules/events/registration/templates/display/regform_display.html
+#, needs-review
+msgid "Account required to apply"
+msgstr "Для подачи заявки нужна учётная запись"
+
+#: indico/modules/events/registration/templates/display/regform_display.html
+#, needs-review
+msgid "Account required to register"
+msgstr "Для регистрации нужна учётная запись"
+
+#: indico/modules/events/registration/templates/display/regform_display.html
+#, needs-review
+msgid "In order to apply for this event you have to be logged in."
+msgstr "Чтобы подать заявку на участие в этом мероприятии, войдите в систему."
+
+#: indico/modules/events/registration/templates/display/regform_display.html
+#, needs-review
+msgid "In order to register for this event you have to be logged in."
+msgstr "Чтобы зарегистрироваться на это мероприятие, войдите в систему."
+
+#: indico/modules/events/registration/templates/display/regform_display.html
+#, needs-review
+msgid "Participation in this event is moderated"
+msgstr "Участие в этом мероприятии требует одобрения организаторов"
+
+#: indico/modules/events/registration/templates/display/regform_display.html
+#, needs-review
+msgid "The organizers will have to approve your application."
+msgstr "Организаторы должны будут одобрить вашу заявку."
+
+#: indico/modules/events/registration/templates/display/regform_list.html
+#, needs-review
+msgid "The maximum number of registrations has been reached"
+msgstr "Достигнуто максимальное количество регистраций"
+
+#: indico/modules/events/registration/templates/display/regform_list.html
+#, needs-review
+msgid "No registration forms available for this event"
+msgstr "Для этого мероприятия нет доступных форм регистрации"
+
+#: indico/modules/events/registration/templates/display/registration_modify.html
+#, needs-review
+msgid "If you modify this registration, it needs to be approved again by the event organizer."
+msgstr "Если вы измените регистрацию, организатор мероприятия должен будет снова её одобрить."
+
+#: indico/modules/events/registration/templates/display/registration_modify.html
+#, needs-review
+msgid "Skip to registration form"
+msgstr "Перейти к форме регистрации"
+
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review
+msgid "Your registration has been rejected"
+msgstr "Ваша регистрация отклонена"
+
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review
+msgid "Contact an event manager if you changed your mind."
+msgstr "Если вы передумали, свяжитесь с организатором мероприятия."
+
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review
+msgid "An event manager will manually validate it."
+msgstr "Организатор мероприятия проверит её вручную."
+
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review
+msgid "Awaiting your payment."
+msgstr "Ожидается ваша оплата."
+
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review
+msgid "Awaiting payment confirmation."
+msgstr "Ожидается подтверждение оплаты."
+
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review
+msgid "Proceed to checkout"
+msgstr "Перейти к оплате"
+
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review, python-format
+msgid "You are allowed to modify your registration until: %(modification_end_dt)s"
+msgstr "Изменить регистрацию можно до %(modification_end_dt)s"
+
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review
+msgid "The modification period is over"
+msgstr "Срок внесения изменений истёк"
+
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review
+msgid "Modifications are not allowed after payment"
+msgstr "Изменения после оплаты не допускаются"
+
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review
+msgid "Modifications are not allowed once approved"
+msgstr "Изменения после одобрения не допускаются"
+
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review
+msgid "Are you sure that you want to withdraw your registration? This action cannot be undone."
+msgstr "Вы уверены, что хотите отозвать регистрацию? Это действие нельзя отменить."
+
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review
+msgid "The registration can no longer be withdrawn. Please contact an organizer."
+msgstr "Отозвать регистрацию уже нельзя. Свяжитесь с организатором."
+
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review
+msgid "Add to Wallet"
+msgstr "Добавить в кошелёк"
+
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review
+msgid "Apple Wallet/Passbook"
+msgstr "Apple Wallet/Passbook"
+
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review
+msgid "Save to Google Wallet"
+msgstr "Сохранить в Google Wallet"
+
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review
+msgid "Save to Apple Wallet/Passbook"
+msgstr "Сохранить в Apple Wallet/Passbook"
+
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review, python-format
+msgid "I have read and accepted the %(link_start)sterms and conditions%(link_end)s and understand that by confirming this order I will be entering into a binding transaction."
+msgstr "Я прочитал(а) и принимаю %(link_start)sусловия%(link_end)s и понимаю, что, подтверждая этот заказ, заключаю обязывающую сделку."
+
+#: indico/modules/events/registration/templates/display/registration_summary.html
+#, needs-review
+msgid "Use this link to come back to this page.<br> Make sure to keep it private as you do not need to be logged in to access it."
+msgstr "По этой ссылке можно вернуться на эту страницу.<br> Не передавайте её другим: для доступа по ней не нужно входить в систему."
+
+#: indico/modules/events/registration/templates/emails/base_registration_details.html
+#, needs-review
+msgid "Total:"
+msgstr "Итого:"
+
+#: indico/modules/events/registration/templates/emails/base_registration_details.html
+#, needs-review
+msgid "Registrant picture"
+msgstr "Фотография участника"
+
+#: indico/modules/events/registration/templates/emails/custom_email_default.html
+#, needs-review, python-brace-format, python-format
+msgid "We're contacting you because you registered for the event %(strong)s{event_title}%(endstrong)s."
+msgstr "Мы пишем вам, потому что вы зарегистрировались на мероприятие %(strong)s{event_title}%(endstrong)s."
+
+#: indico/modules/events/registration/templates/emails/custom_email_default.html
+#, needs-review
+msgid "You can view your registration details on this page:"
+msgstr "Сведения о вашей регистрации можно посмотреть на этой странице:"
+
+#: indico/modules/events/registration/templates/emails/invitation_default.html
+#, needs-review
+msgid "We'd like to invite you to register for the following event:"
+msgstr "Приглашаем вас зарегистрироваться на мероприятие:"
+
+#: indico/modules/events/registration/templates/emails/registration_creation_to_managers.html
+#, needs-review, python-format
+msgid "New pending registration for %(title)s"
+msgstr "Новая регистрация (ожидает одобрения): %(title)s"
+
+#: indico/modules/events/registration/templates/emails/registration_creation_to_managers.html
+#, needs-review, python-format
+msgid "New registration for %(title)s"
+msgstr "Новая регистрация: %(title)s"
+
+#: indico/modules/events/registration/templates/emails/registration_creation_to_managers.html
+#, needs-review, python-format
+msgid "There is a new registration for the event %(strong)s%(title)s%(endstrong)s under %(strong)s%(name)s%(endstrong)s."
+msgstr "Новая регистрация на мероприятие %(strong)s%(title)s%(endstrong)s: %(strong)s%(name)s%(endstrong)s."
+
+#: indico/modules/events/registration/templates/emails/registration_creation_to_managers.html
+#, needs-review
+msgid "To manage this registration form follow this link:"
+msgstr "Чтобы управлять формой регистрации, перейдите по ссылке:"
+
+#: indico/modules/events/registration/templates/emails/registration_creation_to_managers.html
+#, needs-review
+msgid "Manage registration form"
+msgstr "Управление формой регистрации"
+
+#: indico/modules/events/registration/templates/emails/registration_creation_to_managers.html
+#, needs-review
+msgid "Please note that it's waiting for manual approval by a manager."
+msgstr "Обратите внимание: она ожидает одобрения организатором."
+
+#: indico/modules/events/registration/templates/emails/registration_creation_to_registrant.html
+#, needs-review, python-format
+msgid "Registration for %(title)s"
+msgstr "Регистрация: %(title)s"
+
+#: indico/modules/events/registration/templates/emails/registration_creation_to_registrant.html
+#, needs-review, python-format
+msgid "Thank you! Your registration for the event %(strong)s%(title)s%(endstrong)s %(at_time)s has been received."
+msgstr "Спасибо! Ваша регистрация на мероприятие %(strong)s%(title)s%(endstrong)s %(at_time)s получена."
+
+#: indico/modules/events/registration/templates/emails/registration_creation_to_registrant.html
+#, needs-review
+msgid "To manage your registration follow this link:"
+msgstr "Чтобы управлять регистрацией, перейдите по ссылке:"
+
+#: indico/modules/events/registration/templates/emails/registration_creation_to_registrant.html
+#, needs-review
+msgid "Manage my registration"
+msgstr "Моя регистрация"
+
+#: indico/modules/events/registration/templates/emails/registration_creation_to_registrant.html
+#, needs-review
+msgid "Please note that this event requires manual approval."
+msgstr "Обратите внимание: участие в этом мероприятии требует одобрения организаторов."
+
+#: indico/modules/events/registration/templates/emails/registration_creation_to_registrant.html
+#, needs-review
+msgid "You will be notified when the registration process is complete."
+msgstr "Вы получите уведомление, когда регистрация будет завершена."
+
+#: indico/modules/events/registration/templates/emails/registration_creation_to_registrant.html
+#, needs-review, python-format
+msgid "Please proceed to the checkout %(link)shere%(endlink)s in order to complete it."
+msgstr "Чтобы завершить регистрацию, перейдите к оплате %(link)sпо этой ссылке%(endlink)s."
+
+#: indico/modules/events/registration/templates/emails/registration_modification_to_managers.html
+#, needs-review, python-format
+msgid "Modified pending registration for %(title)s"
+msgstr "Изменена регистрация (ожидает одобрения): %(title)s"
+
+#: indico/modules/events/registration/templates/emails/registration_modification_to_managers.html
+#, needs-review, python-format
+msgid "Modified registration for %(title)s"
+msgstr "Изменена регистрация: %(title)s"
+
+#: indico/modules/events/registration/templates/emails/registration_modification_to_managers.html
+#, needs-review, python-format
+msgid "There was a modification for the registration for the event %(strong)s%(title)s%(endstrong)s under %(strong)s%(name)s%(endstrong)s."
+msgstr "Изменена регистрация участника %(strong)s%(name)s%(endstrong)s на мероприятие %(strong)s%(title)s%(endstrong)s."
+
+#: indico/modules/events/registration/templates/emails/registration_modification_to_registrant.html
+#, needs-review, python-format
+msgid "Registration modified for %(title)s"
+msgstr "Регистрация изменена: %(title)s"
+
+#: indico/modules/events/registration/templates/emails/registration_modification_to_registrant.html
+#, needs-review, python-format
+msgid "Your registration for the event %(strong)s%(title)s%(endstrong)s%(at_time)s has been modified."
+msgstr "Ваша регистрация на мероприятие %(strong)s%(title)s%(endstrong)s%(at_time)s изменена."
+
+#: indico/modules/events/registration/templates/emails/registration_receipt_created_to_managers.html
+#, needs-review, python-format
+msgid "Document published for registration in %(title)s"
+msgstr "Опубликован документ по регистрации: %(title)s"
+
+#: indico/modules/events/registration/templates/emails/registration_receipt_created_to_managers.html
+#, needs-review, python-format
+msgid "Document created for registration in %(title)s"
+msgstr "Создан документ по регистрации: %(title)s"
+
+#: indico/modules/events/registration/templates/emails/registration_receipt_created_to_managers.html
+#, needs-review, python-format
+msgid "The following document has been published for the event %(strong)s%(title)s%(endstrong)s under the registration for %(strong)s%(name)s%(endstrong)s:"
+msgstr "Для регистрации участника %(strong)s%(name)s%(endstrong)s на мероприятие %(strong)s%(title)s%(endstrong)s опубликован документ:"
+
+#: indico/modules/events/registration/templates/emails/registration_receipt_created_to_managers.html
+#, needs-review, python-format
+msgid "The following document has been created for the event %(strong)s%(title)s%(endstrong)s under the registration for %(strong)s%(name)s%(endstrong)s:"
+msgstr "Для регистрации участника %(strong)s%(name)s%(endstrong)s на мероприятие %(strong)s%(title)s%(endstrong)s создан документ:"
+
+#: indico/modules/events/registration/templates/emails/registration_receipt_created_to_registrant.html
+#, needs-review, python-format
+msgid "New document available for %(title)s"
+msgstr "Новый документ: %(title)s"
+
+#: indico/modules/events/registration/templates/emails/registration_receipt_created_to_registrant.html
+#, needs-review, python-format
+msgid "A document regarding your registration for the event %(strong)s%(title)s%(endstrong)s %(at_time)s has been made available to you:"
+msgstr "Вам доступен документ, касающийся вашей регистрации на мероприятие %(strong)s%(title)s%(endstrong)s %(at_time)s:"
+
+#: indico/modules/events/registration/templates/emails/registration_receipt_created_to_registrant.html
+#, needs-review, python-format
+msgid "A document regarding your registration for the event %(strong)s%(title)s%(endstrong)s %(at_time)s has been made available to you and sent to you as an attachment."
+msgstr "Вам доступен документ, касающийся вашей регистрации на мероприятие %(strong)s%(title)s%(endstrong)s %(at_time)s. Он также приложен к этому письму."
+
+#: indico/modules/events/registration/templates/emails/registration_reminder_default.html
+#, needs-review
+msgid "This is a reminder to register for the following event:"
+msgstr "Напоминаем о регистрации на мероприятие:"
+
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_managers.html
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_registrant.html
+#, needs-review, python-format
+msgid "Registration complete for %(title)s"
+msgstr "Регистрация завершена: %(title)s"
+
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_managers.html
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_registrant.html
+#, needs-review, python-format
+msgid "Registration pending for %(title)s"
+msgstr "Регистрация ожидает одобрения: %(title)s"
+
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_managers.html
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_registrant.html
+#, needs-review, python-format
+msgid "Registration rejected for %(title)s"
+msgstr "Регистрация отклонена: %(title)s"
+
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_managers.html
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_registrant.html
+#, needs-review, python-format
+msgid "Registration withdrawn for %(title)s"
+msgstr "Регистрация отозвана: %(title)s"
+
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_managers.html
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_registrant.html
+#, needs-review, python-format
+msgid "Registration unpaid for %(title)s"
+msgstr "Регистрация не оплачена: %(title)s"
+
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_managers.html
+#, needs-review, python-format
+msgid "The registration for the event %(strong)s%(title)s%(endstrong)s under %(strong)s%(name)s%(endstrong)s is now %(strong)scomplete%(endstrong)s."
+msgstr "Регистрация участника %(strong)s%(name)s%(endstrong)s на мероприятие %(strong)s%(title)s%(endstrong)s %(strong)sзавершена%(endstrong)s."
+
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_managers.html
+#, needs-review, python-format
+msgid "The registration for the event %(strong)s%(title)s%(endstrong)s under %(strong)s%(name)s%(endstrong)s is now %(strong)spending%(endstrong)s."
+msgstr "Регистрация участника %(strong)s%(name)s%(endstrong)s на мероприятие %(strong)s%(title)s%(endstrong)s %(strong)sожидает одобрения%(endstrong)s."
+
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_managers.html
+#, needs-review, python-format
+msgid "The registration for the event %(strong)s%(title)s%(endstrong)s under %(strong)s%(name)s%(endstrong)s is now %(strong)srejected%(endstrong)s."
+msgstr "Регистрация участника %(strong)s%(name)s%(endstrong)s на мероприятие %(strong)s%(title)s%(endstrong)s %(strong)sотклонена%(endstrong)s."
+
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_managers.html
+#, needs-review, python-format
+msgid "The registration for the event %(strong)s%(title)s%(endstrong)s under %(strong)s%(name)s%(endstrong)s is now %(strong)swithdrawn%(endstrong)s."
+msgstr "Регистрация участника %(strong)s%(name)s%(endstrong)s на мероприятие %(strong)s%(title)s%(endstrong)s %(strong)sотозвана%(endstrong)s."
+
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_managers.html
+#, needs-review, python-format
+msgid "The registration for the event %(strong)s%(title)s%(endstrong)s under %(strong)s%(name)s%(endstrong)s is now %(strong)sunpaid%(endstrong)s."
+msgstr "Регистрация участника %(strong)s%(name)s%(endstrong)s на мероприятие %(strong)s%(title)s%(endstrong)s %(strong)sне оплачена%(endstrong)s."
+
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_registrant.html
+#, needs-review, python-format
+msgid "Your registration for the event %(link)s%(title)s%(endlink)s %(at_time)s is now %(strong)scomplete%(endstrong)s."
+msgstr "Ваша регистрация на мероприятие %(link)s%(title)s%(endlink)s %(at_time)s %(strong)sзавершена%(endstrong)s."
+
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_registrant.html
+#, needs-review, python-format
+msgid "Your registration for the event %(link)s%(title)s%(endlink)s %(at_time)s is now %(strong)spending%(endstrong)s."
+msgstr "Ваша регистрация на мероприятие %(link)s%(title)s%(endlink)s %(at_time)s %(strong)sожидает одобрения%(endstrong)s."
+
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_registrant.html
+#, needs-review, python-format
+msgid "Your registration for the event %(link)s%(title)s%(endlink)s %(at_time)s is now %(strong)srejected%(endstrong)s."
+msgstr "Ваша регистрация на мероприятие %(link)s%(title)s%(endlink)s %(at_time)s %(strong)sотклонена%(endstrong)s."
+
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_registrant.html
+#, needs-review, python-format
+msgid "Your registration for the event %(link)s%(title)s%(endlink)s %(at_time)s is now %(strong)swithdrawn%(endstrong)s."
+msgstr "Ваша регистрация на мероприятие %(link)s%(title)s%(endlink)s %(at_time)s %(strong)sотозвана%(endstrong)s."
+
+#: indico/modules/events/registration/templates/emails/registration_state_update_to_registrant.html
+#, needs-review, python-format
+msgid "Your registration for the event %(link)s%(title)s%(endlink)s %(at_time)s is now %(strong)sunpaid%(endstrong)s."
+msgstr "Ваша регистрация на мероприятие %(link)s%(title)s%(endlink)s %(at_time)s %(strong)sне оплачена%(endstrong)s."
+
+#: indico/modules/events/registration/templates/pdf/participants_book.html
+#, needs-review
+msgid "Registrants List"
+msgstr "Список участников"
+
+#: indico/modules/events/registration/templates/pdf/participants_book.html
+#, needs-review
+msgid "Registrants Book"
+msgstr "Сведения об участниках"
+
+#: indico/modules/events/registration/templates/pdf/participants_book.html
+#, needs-review
+msgid "Table of Contents"
+msgstr "Содержание"
+
+#: indico/modules/events/registration/templates/pdf/participants_book.html
+#: indico/modules/events/registration/wallets/apple.py
+#: indico/modules/logs/models/entries.py
+#, needs-review
+msgid "Registration details"
+msgstr "Данные регистрации"
+
+#: indico/modules/events/registration/templates/pdf/participants_book.html
+#, needs-review
+msgid "Personal details"
+msgstr "Личные данные"
+
+#: indico/modules/events/registration/templates/pdf/participants_book.html
+#, needs-review, python-format
+msgid "Page %(page)s"
+msgstr "Страница %(page)s"
+
+#: indico/modules/events/registration/templates/pdf/participants_table.html
+#, needs-review
+msgid "List of registrants"
+msgstr "Список участников"
+
+#: indico/modules/events/registration/wallets/apple.py
+#, needs-review
+msgid "Ticket number"
+msgstr "Номер билета"
+
+#: indico/modules/events/registration/wallets/apple.py
+#, needs-review
+msgid "Event page"
+msgstr "Страница мероприятия"
+
+#: indico/modules/events/registration/wallets/google.py
+#, needs-review
+msgid "Could not generate ticket"
+msgstr "Не удалось создать билет"
 
